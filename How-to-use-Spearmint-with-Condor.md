@@ -44,11 +44,13 @@ You may
 
 ![Branin function equation](http://www.sfu.ca/~ssurjano/branin2.png)
 
-Branin function is one of the standard function to test optimization performance.
+Branin function is one of the standard function to test optimization performance. The recommended values of a, b, c, r, s and t are: a = 1, b = 5.1 ⁄ (4π<sup>2</sup>), c = 5 ⁄ π, r = 6, s = 10 and t = 1 ⁄ (8π).
 
 Branin function has three global minima:
 
 ![Branin function minimums](http://www.sfu.ca/~ssurjano/branin3.png)
+
+(reference: <http://www.sfu.ca/~ssurjano/branin.html>)
 
 ## Creating target function
 
