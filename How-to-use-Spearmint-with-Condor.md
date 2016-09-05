@@ -20,8 +20,10 @@ Codes used in the following explanation can be found in `./examples/condor/`.
 
 ## Setting up your experiment
 
-1. Create a callable objective function. i.e. `./examples/condor/branin.py`
+1. Create a callable objective function.
 1. Create a config file.
+1. Do a dry-run to get a `expr_name.sub.template`.
+1. Customize as you want.
 
 ## Running spearmint
 
@@ -34,4 +36,36 @@ Spearmint does not support extra utility for result examination.
 
 You may
 * examine the terminal stdout and stderr,
-* or directly load result from database
+* or directly load result from database.
+
+# Example: branin function
+
+![Branin function graph](http://www.sfu.ca/~ssurjano/branin.png)
+
+![Branin function equation](http://www.sfu.ca/~ssurjano/branin2.png)
+
+Branin function is one of the standard function to test optimization performance.
+
+Branin function has three global minima:
+
+![Branin function minimums](http://www.sfu.ca/~ssurjano/branin3.png)
+
+## Creating target function
+
+TODO
+
+## Setup configuration file
+
+TODO
+
+## Customize submit file
+
+TODO
+
+## Run with spearmint
+
+TODO
+
+## Examine the results
+
+TODO
