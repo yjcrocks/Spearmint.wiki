@@ -9,7 +9,7 @@
 ## Install Spearmint
 
 ```sh
-git clone https://github.com/yjchang27/Spearmint.git
+git clone https://github.com/yjcrocks/Spearmint.git
 cd Spearmint
 pip install -e .
 ```
