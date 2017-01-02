@@ -138,7 +138,7 @@ The following is the example of the typical configuration file.
 
 The brief explanation on each slot is as follows:
 
-1. **language**: Just use the "PYTHON"
+1. **language**: Just use the "PYTHON". Other languages are all borken.
 1. **experiment-name**: Write the unique name that can be differed from other experiment
 1. **polling-time**: The frequency of spearmint checking whether job is over.
 1. **resources**: Resources a spearmint can use to run a job
