@@ -90,7 +90,60 @@ containing the result.
 
 ## Setup configuration file
 
-TODO
+Next step is to build a configuration file named `config.json`.
+As the file name suggests, it should be written in JSON format.
+The following is the example of the typical configuration file.
+
+```json
+{
+    "language"        : "PYTHON",
+    "experiment-name" : "branin-distributed-example",
+    "polling-time"    : 1,
+    "resources" : {
+        "my-machine" : {
+            "scheduler"         : "local",
+            "max-concurrent"    : 1,
+            "max-finished-jobs" : 10
+        },
+        "cluster" : {
+            "scheduler"         : "Condor",
+            "max-concurrent"    : 20,
+            "max-finished-jobs" : 50
+        }
+    },
+    "tasks": {
+        "branin" : {
+            "type"       : "OBJECTIVE",
+            "likelihood" : "NOISELESS",
+            "main-file"  : "branin",
+            "resources"  : ["my-machine", "cluster"]
+        }
+    },
+    "variables": {
+        "x" : {
+            "type" : "FLOAT",
+            "size" : 1,
+            "min"  : -5,
+            "max"  : 10
+        },
+        "y" : {
+            "type" : "FLOAT",
+            "size" : 1,
+            "min"  : 0,
+            "max"  : 15
+        }
+    }
+}
+```
+
+The brief explanation on each slot is as follows:
+
+1. language: Just use the "PYTHON"
+1. experiment-name: Write the unique name that can be differed from other experiment
+1. polling-time: The frequency of spearmint checking whether job is over.
+1. resources: Resources a spearmint can use to run a job
+ * Each resource consists of name, scheduler, max-concurrent, max-finished-jobs. The only variables you will use for scheduler are `Condor` and `local`. It's case-sensitive, so becareful when writing.
+
 
 ## Customize submit file
 
