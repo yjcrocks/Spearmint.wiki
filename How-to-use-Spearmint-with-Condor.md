@@ -146,7 +146,7 @@ The brief explanation on each slot is as follows:
 1. **tasks**: It defines the algorithm a spearmint will use for optimization. Follow the provided format.
 1. **variables**: Here, we put types and constraints for each hyperparameter.
 
-## Customize submit file
+## Run and Customize a submit file
 
 Now you are ready to run the job. Try it!
 
