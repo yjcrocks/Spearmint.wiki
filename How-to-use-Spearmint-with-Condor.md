@@ -148,12 +148,20 @@ The brief explanation on each slot is as follows:
 
 ## Customize submit file
 
-TODO
+Now you are ready to run the job. Try it!
 
-## Run with spearmint
+```sh
+python SPEARMINT_DIR/spearmint/main.py EXPERIMENT_DIR
+```
 
-TODO
+When you run the job, you can see `experiment-name.sub.template` being created.
+This file is a template for the actual condor submit files that spearmint will use.
+Most of them are okay to use as they are but take a look at `request_cpu`, `request_memory`
+since these values are crucial when Condor assigning jobs to matching machines.
 
 ## Examine the results
 
-TODO
+Spearmint does not provide a specific tool to examine the result.
+Usually, `stdout` and `stderr` which is a typical terminal output of program would work as a single monitoring channel for how well spearmint is finding the global minimum.
+
+You can code your own program to view the result. All the information are saved in MongoDB, and you can fetch data from it.
