@@ -1,1 +1,1 @@
-Welcome to the Spearmint wiki!
+Go to [How to use Spearmint with Condor](How-to-use-Spearmint-with-Condor)
