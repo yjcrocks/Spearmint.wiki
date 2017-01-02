@@ -138,13 +138,13 @@ The following is the example of the typical configuration file.
 
 The brief explanation on each slot is as follows:
 
-1. language: Just use the "PYTHON"
-1. experiment-name: Write the unique name that can be differed from other experiment
-1. polling-time: The frequency of spearmint checking whether job is over.
-1. resources: Resources a spearmint can use to run a job
+1. **language**: Just use the "PYTHON"
+1. **experiment-name**: Write the unique name that can be differed from other experiment
+1. **polling-time**: The frequency of spearmint checking whether job is over.
+1. **resources**: Resources a spearmint can use to run a job
  * Each resource consists of name, scheduler, max-concurrent, max-finished-jobs. The only variables you will use for scheduler are `Condor` and `local`. It's case-sensitive, so be careful when writing.
-1. tasks: It defines the algorithm a spearmint will use for optimization. Follow the provided format.
-1. variables: Here, we put types and constraints for each hyperparameter.
+1. **tasks**: It defines the algorithm a spearmint will use for optimization. Follow the provided format.
+1. **variables**: Here, we put types and constraints for each hyperparameter.
 
 ## Customize submit file
 
