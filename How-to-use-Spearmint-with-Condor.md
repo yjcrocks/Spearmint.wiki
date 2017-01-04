@@ -1,3 +1,5 @@
+> Companion slide: http://slides.com/yjc/hello-spearmint/fullscreen
+
 # Installation
 
 ## Prerequisite
